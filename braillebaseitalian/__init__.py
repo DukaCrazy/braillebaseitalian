@@ -47,5 +47,23 @@ class BrailleBaseItalian(BrailleBase):
         self.append_braille_letter("Ç", ["⠯"],1)
 
         self.append_braille_letter("&", ["⠯"])
+        self.append_braille_letter("§", ["⠬"]) #2026/12/04
+        self.append_braille_letter("€", ["⠨","⠑"]) #2026/12/04
+         
+        self.append_braille_letter("*", ["⠔"]) #2026/12/04
+
+        self.append_braille_letter("?", ["⠢"]) #2026/12/04
+
+        self.append_braille_letter("…", ["⠄","⠄","⠄"])
+        self.append_braille_letter("...", ["⠄","⠄","⠄"])
+
+        self.append_braille_letter("_", ["⠸"]) #2026/12/04
         self.append_braille_letter("-", ["⠤"])
-        self.append_braille_letter("…", ["⠄"])
+        self.append_braille_letter("/", ["⠌"]) #2026/12/04
+
+        self.append_braille_letter("[", ["⠷"]) #2026/12/04
+        self.append_braille_letter("]", ["⠾"]) #2026/12/04
+        self.append_braille_letter("{", ["⠯"]) #2026/12/04
+        self.append_braille_letter("}", ["⠽"]) #2026/12/04
+        self.append_braille_letter("(", ["⠶"]) #2026/12/04
+        self.append_braille_letter(")", ["⠶"]) #2026/12/04
